@@ -1,0 +1,99 @@
+:root{
+  --bg:#070707;
+  --panel:#0f1112;
+  --card:#111315;
+  --muted:#9aa4af;
+  --accent:#2b6df6;
+  --danger:#f04343;
+  --accent-2:#06d6a0;
+}
+
+*{box-sizing:border-box}
+html,body,.app{height:100%}
+body{
+  margin:0;
+  font-family:Inter, "Segoe UI", system-ui, Arial, sans-serif;
+  background:var(--bg);
+  color:#e6eef6;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* layout */
+.app{display:flex;min-height:100vh}
+
+/* sidebar */
+.sidebar{
+  width:260px;
+  background:var(--panel);
+  padding:18px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  border-right:1px solid #0b0b0b;
+}
+.profile{display:flex;gap:12px;align-items:center}
+.avatar{width:44px;height:44px;border-radius:50%;background:#121212;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent-2)}
+.info .name{font-size:13px;text-transform:capitalize}
+.info .email{font-size:12px;color:var(--muted)}
+.search input{width:100%;padding:8px;border-radius:8px;border:1px solid #141414;background:#0b0b0b;color:#ddd}
+.nav{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.nav-item{
+  background:transparent;border:none;color:var(--muted);padding:10px;border-radius:8px;text-align:left;cursor:pointer;font-size:14px
+}
+.nav-item.active{background:#121214;color:#e6eef6}
+.sidebar-footer{margin-top:auto}
+.sidebar-footer button{width:100%;padding:10px;border-radius:8px;border:none;background:#0b6cff;color:white;cursor:pointer}
+
+/* main */
+.main{flex:1;padding:28px 36px;overflow:auto}
+.main-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.main-header h1{margin:0;font-size:26px}
+.subtitle{color:var(--muted);font-size:13px;margin-top:6px}
+.todayDate{color:var(--muted);font-size:13px}
+
+/* center card */
+.center-card{display:flex;justify-content:center;margin:20px 0}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:10px;text-align:center;max-width:420px}
+.card p{color:var(--muted);font-size:14px;margin:8px 0}
+.card button{margin-top:8px;padding:8px 12px;border-radius:8px;border:none;background:var(--accent);color:white;cursor:pointer}
+
+/* add task */
+.add-task{display:flex;gap:10px;margin:18px 0}
+.add-task input,.add-task select{padding:10px;border-radius:8px;border:1px solid #141414;background:#0b0b0b;color:#e6eef6}
+.add-task button{padding:10px 14px;border-radius:8px;border:none;background:var(--accent);color:white;cursor:pointer}
+
+/* content area */
+.content-area{margin-top:6px}
+
+/* task card */
+.task-row{display:flex;align-items:center;justify-content:space-between;padding:10px;border-radius:8px;background:var(--card);margin-bottom:8px;border:1px solid #121212}
+.task-left{display:flex;align-items:center;gap:12px}
+.checkbox{
+  width:20px;height:20px;border-radius:50%;border:2px solid #30343a;display:flex;align-items:center;justify-content:center;cursor:pointer
+}
+.task-title{font-size:15px}
+.meta{color:var(--muted);font-size:13px;margin-top:4px;display:flex;gap:8px;align-items:center}
+
+/* actions */
+.actions{display:flex;gap:8px;align-items:center}
+.icon-btn{background:transparent;border:none;color:var(--muted);cursor:pointer;font-size:16px}
+.icon-important{color:#f4c542}
+
+/* suggestions */
+.suggestions{width:320px;padding:18px;background:var(--panel);display:flex;flex-direction:column;border-left:1px solid #0b0b0b}
+.suggestion-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.suggestion-item{display:flex;align-items:center;justify-content:space-between;padding:8px;border-radius:8px;background:transparent}
+
+/* planned groups (collapsible) */
+.group {margin:6px 0}
+.group-header{display:flex;align-items:center;justify-content:space-between;padding:8px;border-radius:8px;background:#0c0c0c;color:var(--muted);cursor:pointer}
+.group-body{margin-top:8px}
+.group-empty{color:var(--muted);padding:8px}
+
+/* small helpers */
+.tag{background:#0d1620;color:var(--muted);padding:4px 8px;border-radius:6px;font-size:12px}
+.due{font-size:13px;color:var(--muted)}
+
+/* responsive */
+@media(max-width:980px){.suggestions{display:none}.sidebar{display:none}.main{padding:16px}}

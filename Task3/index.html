@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dark To-Do — My Day / Planned</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="profile">
+        <div class="avatar">SV</div>
+        <div class="info">
+          <div class="name">sai vaishnavi</div>
+          <div class="email">alladasaivaishnavi@outlook.com</div>
+        </div>
+      </div>
+
+      <div class="search">
+        <input id="search" placeholder="Search tasks..." />
+      </div>
+
+      <nav class="nav">
+        <button class="nav-item active" data-section="myday">My Day</button>
+        <button class="nav-item" data-section="important">Important</button>
+        <button class="nav-item" data-section="planned">Planned</button>
+        <button class="nav-item" data-section="tasks">All Tasks</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="newList">+ New list</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="main-header">
+        <div>
+          <h1 id="sectionTitle">My Day</h1>
+          <div id="sectionSubtitle" class="subtitle"></div>
+        </div>
+        <div class="todayDate" id="todayDate"></div>
+      </header>
+
+      <section class="center-card" id="centerCard">
+        <div class="card">
+          <div class="card-icon">📘</div>
+          <h3>Focus on your day</h3>
+          <p>Get things done with My Day — a list that refreshes every day.</p>
+          <button id="quickAddMyDay">Add sample to My Day</button>
+        </div>
+      </section>
+
+      <section class="add-task">
+        <input id="taskInput" placeholder="Add a task" />
+        <input id="dueInput" type="date" title="Due date" />
+        <select id="listSelect">
+          <option value="tasks">Tasks</option>
+        </select>
+        <button id="addBtn">Add</button>
+      </section>
+
+      <div id="contentArea" class="content-area">
+        <!-- Rendered by JS -->
+      </div>
+    </main>
+
+    <aside class="suggestions">
+      <header><h3>Suggestions</h3></header>
+      <ul id="suggestionList" class="suggestion-list"></ul>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
